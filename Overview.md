@@ -36,9 +36,9 @@ Accepts a size page and two biome pages. Arranges biomes in an infinite maze pat
 ### Terrain Generators
 These make the terrain. You have seen them as Standard World, Flat World, Cave World, etc.
 #### Maze World
-The world is a maze. The floor and walls are 16 blocks wide. It accepts two Terrain Blocks (unlike *Mystcraft*'s generators that accepts a Sea Block and a Terrain Block). The Terrain Block page closest to the Maze World page is the floor.
+The world is a maze. The floor and walls are 16 blocks wide. It accepts two Terrain Blocks (unlike *Mystcraft*'s generators that accept one Sea Block and one Terrain Block). The Terrain Block page closest to the Maze World page is the floor of the maze.
 ## Blocks
 ### Traffic Cone
 Just a fun decorative block for those who have played *Uru*. Ensure explorers stay within DRC-approved areas!
 ### Unstable Book Receptacle
-This is a creative-only block unless you enable the recipe in the config. It works like a regular Book Receptacle, but when a Descriptive Book is inserted, the portal transports the player to a new Age every time it is used, and when a Linking Book is inserted, the portal transports a player to random coordinates within the Age every time it is used.
+This is a creative-only block unless you enable the recipe in the config. It works like a regular Book Receptacle, but when a Descriptive Book is inserted, the portal transports the player to a new Age every time it is used, and when a Linking Book is inserted, the portal transports a player to random coordinates within the corresponding Age every time it is used.
