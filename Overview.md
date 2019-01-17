@@ -32,7 +32,7 @@ Biomes are infinite bands that run from east to west or north to south. Accepts 
 #### Island
 Accepts a size page and a single biome page. If used in conjunction with a Standard World page, it will generate an island in the middle of an infinite ocean.
 #### Maze
-Accepts a size page. Arranges biomes in an infinite maze pattern. The size page affects how wide the walls and floors are.
+Accepts a size page and two biome pages. Arranges biomes in an infinite maze pattern. The size page affects how wide the walls and floors are.
 ### Terrain Generators
 These make the terrain. You have seen them as Standard World, Flat World, Cave World, etc.
 #### Maze World
