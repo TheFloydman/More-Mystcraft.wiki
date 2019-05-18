@@ -13,7 +13,8 @@ These are the same structures found in the Overworld, but *More Mystcraft* allow
 This page accepts one modifier: a Structure Block. Pyramids will spawn randomly around the Age. The page itself will start to cause instability if it is included more than three times in the same Book.
 ### Ocean Monuments
 This page does not accept any modifiers. It allows Ocean Monuments to spawn in Ages, but it will only spawn in Deep Ocean biomes. The page itself will start to cause instability if it is included more than three times in the same Book.
-### Size
+### Lacking Ores
+This pages stops ore generation in the ground. (Ores used in structures like obelisks will still spawn.) It should work for any ore (including modded ores) that post to OreGenEvent. Be careful to not use it together with "Dense Ores". They will cancel each other out and you'll get some unwanted side effects.
 Tiny, Small, Medium, Large, and Huge. These are only used by other *More Mystcraft* pages.
 ### Tilt
 No Tilt (0°), Half Tilt (45°), Full Tilt (90°). Sequential pages will be averaged from left-to-right. These are only used by *More Mystcraft*'s Tinted Sun page.
