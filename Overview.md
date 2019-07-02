@@ -43,3 +43,6 @@ The world is a maze. The floor and walls are 16 blocks wide. It accepts two Terr
 Just a fun decorative block for those who have played *Uru*. Ensure explorers stay within DRC-approved areas!
 ### Unstable Book Receptacle
 This is a creative-only block unless you enable the recipe in the config. It works like a regular Book Receptacle, but when a Descriptive Book is inserted, the portal transports the player to a new Age every time it is used, and when a Linking Book is inserted, the portal transports a player to random coordinates within the corresponding Age every time it is used.
+## Items
+### Maintainer Suit
+A fully-protective suit you can use to visit ages with unknown dangers. When inside a maintainer suit, your vision and movements are restricted, and you cannot interact with anything outside the suit, but you can still access your inventory, and you are fully protected from any and all dangers. The suit has the added benefit of linking with you when you are inside it, and it also includes a readout of any potion effects an age may inflict due to instability.
